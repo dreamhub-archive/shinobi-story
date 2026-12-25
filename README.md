@@ -20,7 +20,7 @@ It implements all three disciplines against chakra, health and agility, with for
 | **Contents** | 76 source files · 1 map · 236 icon sheets · 1 sound |
 
 **Browse it with sprite previews and in-page file viewing:**
-https://archive.atomixentertainment.org/shinobi-story
+https://atomixentertainment.org/shinobi-story
 
 Part of a [93-project archive of publicly released BYOND / Dream Maker game source](https://github.com/dreamhub-archive), preserved so it stays available.
 
